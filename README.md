@@ -18,4 +18,4 @@ Crio sites e produtos digitais, da ideia até o ar. Estudo Análise e Desenvolvi
 
 ### Contato
 
-[arrudajoao.03@hotmail.com](mailto:arrudajoao.03@hotmail.com) | [LinkedIn](https://br.linkedin.com/in/jo%C3%A3o-henrique-arruda-shimoda-2915402a9) | [Instagram](https://www.instagram.com/joaoshimoda_/)
+[arrudajoao.03@hotmail.com](mailto:arrudajoao.03@hotmail.com) | [LinkedIn](https://www.linkedin.com/in/joaoshimoda) | [Instagram](https://www.instagram.com/joaoshimoda_/)
